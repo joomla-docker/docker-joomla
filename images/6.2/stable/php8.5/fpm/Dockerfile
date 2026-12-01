@@ -132,9 +132,9 @@ RUN set -eux; \
 	php-fpm -t
 
 # Joomla release changes reuse the PHP extension and configuration layers.
-ENV JOOMLA_VERSION=6.2.0
-ARG JOOMLA_URL="https://github.com/joomla/joomla-cms/releases/download/6.2.0/Joomla_6.2.0-Stable-Full_Package.tar.zst"
-ENV JOOMLA_SHA512=5d61beed1b2ced52ee96b312d327e8f3616cdd93e5d4a759bef9bc0cee384232a21e3b85e15f659edcdb83fb5ea9969cd009722eeb6151303cc5e6c9d6dc26bc
+ENV JOOMLA_VERSION=6.2.1
+ARG JOOMLA_URL="https://github.com/joomla/joomla-cms/releases/download/6.2.1/Joomla_6.2.1-Stable-Full_Package.tar.zst"
+ENV JOOMLA_SHA512=d0e35746241887453fae0f70d4a163d303512502d955e6fe9fd60c1be1183e0edd7fd177d450861e02790b036b1e3b29c21b2575203ecd9097acb87c7b68ec64
 
 RUN set -eux; \
 	savedAptMark="$(apt-mark showmanual)"; \

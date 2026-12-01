@@ -1,5 +1,5 @@
 # NOTE: THIS DOCKERFILE IS GENERATED VIA "src/build/build.sh". DO NOT EDIT.
-FROM joomla:6.2.0-php8.3-apache
+FROM joomla:6.2.1-php8.3-apache
 
 ENV JOOMLA_XDEBUG_CLIENT_HOST="host.docker.internal"
 ENV JOOMLA_XDEBUG_CLIENT_PORT="9003"

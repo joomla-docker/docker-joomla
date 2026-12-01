@@ -480,12 +480,12 @@
           "5.4",
           "5"
         ],
-        "package": "https://github.com/joomla/joomla-cms/releases/download/5.4.10/Joomla_5.4.10-Stable-Full_Package.tar.zst",
+        "package": "https://github.com/joomla/joomla-cms/releases/download/5.4.11/Joomla_5.4.11-Stable-Full_Package.tar.zst",
         "packageType": "tar.zst",
         "php": "8.3",
-        "sha512": "31a29996d6234aa8d73384abd9ad91a1b7865cef79a17e747c389164ecf5f7c47deefcb38cd18ebf57eb409d10f531152c390caf7da50e6ad403acc32c791832",
+        "sha512": "a58efc431bb49103f4d53c1b1e550f578a678481a6c07ec972bb386c6a93d3a285dc4cdbda3b8d4e753763af7e6d9f93396d489ae6b1e381d9ae7bbe90f598b2",
         "variant": "apache",
-        "version": "5.4.10"
+        "version": "5.4.11"
       }
     },
     "variants": [
@@ -1515,12 +1515,12 @@
           "6",
           "latest"
         ],
-        "package": "https://github.com/joomla/joomla-cms/releases/download/6.2.0/Joomla_6.2.0-Stable-Full_Package.tar.zst",
+        "package": "https://github.com/joomla/joomla-cms/releases/download/6.2.1/Joomla_6.2.1-Stable-Full_Package.tar.zst",
         "packageType": "tar.zst",
         "php": "8.4",
-        "sha512": "5d61beed1b2ced52ee96b312d327e8f3616cdd93e5d4a759bef9bc0cee384232a21e3b85e15f659edcdb83fb5ea9969cd009722eeb6151303cc5e6c9d6dc26bc",
+        "sha512": "d0e35746241887453fae0f70d4a163d303512502d955e6fe9fd60c1be1183e0edd7fd177d450861e02790b036b1e3b29c21b2575203ecd9097acb87c7b68ec64",
         "variant": "apache",
-        "version": "6.2.0"
+        "version": "6.2.1"
       }
     },
     "variants": [
