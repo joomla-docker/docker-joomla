@@ -133,9 +133,9 @@ RUN set -eux; \
 	php-fpm -t
 
 # Joomla release changes reuse the PHP extension and configuration layers.
-ENV JOOMLA_VERSION=5.4.11
-ARG JOOMLA_URL="https://github.com/joomla/joomla-cms/releases/download/5.4.11/Joomla_5.4.11-Stable-Full_Package.tar.zst"
-ENV JOOMLA_SHA512=a58efc431bb49103f4d53c1b1e550f578a678481a6c07ec972bb386c6a93d3a285dc4cdbda3b8d4e753763af7e6d9f93396d489ae6b1e381d9ae7bbe90f598b2
+ENV JOOMLA_VERSION=5.4.12
+ARG JOOMLA_URL="https://github.com/joomla/joomla-cms/releases/download/5.4.12/Joomla_5.4.12-Stable-Full_Package.tar.zst"
+ENV JOOMLA_SHA512=d3c058f6e0123d338f7bc11b2a3a689124385d1bd84f4633b705c4b2214933b2f2cd34981e0f2c7be3cc0ecf9ae59ef68e33cd94f9719c8c444df17b1604268f
 
 RUN set -eux; \
 	apk add --no-cache --virtual .joomla-extract-deps \
